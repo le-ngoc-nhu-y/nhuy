@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\lengo\\source\\repos\\ERP5\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|c:\\users\\lengo\\source\\repos\\erp5\\erp5\\pages\\inventoryitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|solutionrelative:erp5\\pages\\inventoryitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|c:\\users\\lengo\\source\\repos\\erp5\\erp5\\models\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|solutionrelative:erp5\\models\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|c:\\users\\lengo\\source\\repos\\erp5\\erp5\\models\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|solutionrelative:erp5\\models\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|c:\\users\\lengo\\source\\repos\\erp5\\erp5\\pages\\inventoryitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|solutionrelative:erp5\\pages\\inventoryitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CF40E3DB-7779-4966-A25A-64C3C44CD69C}|ERP5\\ERP5.csproj|c:\\users\\lengo\\source\\repos\\erp5\\erp5\\pages\\inventoryitems\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -546,7 +546,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -558,15 +558,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\lengo\\source\\repos\\ERP5\\ERP5\\Pages\\InventoryItems\\Index.cshtml",
               "RelativeDocumentMoniker": "ERP5\\Pages\\InventoryItems\\Index.cshtml",
               "ToolTip": "C:\\Users\\lengo\\source\\repos\\ERP5\\ERP5\\Pages\\InventoryItems\\Index.cshtml",
               "RelativeToolTip": "ERP5\\Pages\\InventoryItems\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-14T06:52:01.138Z"
+              "WhenOpened": "2025-11-14T06:52:01.138Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -594,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "PurchaseOrderItem.cs",
               "DocumentMoniker": "C:\\Users\\lengo\\source\\repos\\ERP5\\ERP5\\Models\\PurchaseOrderItem.cs",
               "RelativeDocumentMoniker": "ERP5\\Models\\PurchaseOrderItem.cs",
@@ -606,7 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "PurchaseOrder.cs",
               "DocumentMoniker": "C:\\Users\\lengo\\source\\repos\\ERP5\\ERP5\\Models\\PurchaseOrder.cs",
               "RelativeDocumentMoniker": "ERP5\\Models\\PurchaseOrder.cs",
